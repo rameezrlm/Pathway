@@ -1,0 +1,41 @@
+.image-carousel {
+    width: 100%;
+    z-index: 0;
+    margin: -55px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.slider {
+    overflow: hidden; 
+    width: 100%;
+    position: relative;
+}
+.slide {
+    display: flex;
+    transition: transform 0.3s ease; 
+}
+.slide img {
+    width: 100%; 
+}
+.dots {
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 2%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.dot.active {
+    background-color: var(--primary-color);
+}

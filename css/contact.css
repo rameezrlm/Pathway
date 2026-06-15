@@ -1,0 +1,140 @@
+.contact-us {
+    width: 100%;
+    background-color: #f9f9f9;
+}
+.contact-us .top .top-head {
+    font-size: 20px;
+    padding-top: 30px;
+}
+
+.top .top-head h1 {
+    text-align: center;
+    margin: 0;
+}
+
+.bottom {
+    display: flex;
+    align-items: flex-start;
+    width: 80%;
+    margin: 0px auto 30px;
+}
+
+.contact {
+    width: 80%;
+}
+
+.contact .contact-form {
+    background-color: white;
+    margin: 30px;
+    padding: 30px;
+}
+
+.contact-form .form-row {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.contact-form .form-group {
+    flex: 1;
+    background-color: white;
+    margin-right: 30px;
+}
+
+.contact-form .form-group:last-child {
+    margin-right: 0;
+}
+
+.contact .contact-form label {
+    background-color: white;
+    display: block;
+    margin-bottom: 5px;
+    border-style: none;
+}
+
+.contact-form #telephone {
+    width: 98.3%;
+    height: 50px;
+}
+
+.contact-form input {
+    background-color: #f9f9f9;
+    width: 96.5%;
+    height: 50px;
+    border-style: none;
+    margin-bottom: 20px;
+    padding: 20px;
+    font-size: medium;
+    outline-color: var(--primary-color);
+}
+
+.contact .contact-form span {
+    background-color: white;
+    color: red;
+}
+
+.contact-form textarea {
+    border: none;
+    background-color: #f9f9f9;
+    height: 150px;
+    width: 98%;
+    padding: 20px;
+    font-size: large;
+    margin-bottom: 20px;
+    resize: none;
+    border-radius: 3px;
+}
+
+.contact-form textarea:focus {
+    outline: none;
+    border: 2px solid var(--primary-color);
+}
+
+.contact-form p {
+    color: red;
+    margin-bottom: 20px;
+}
+.contact-form .btn {
+    width: 20%;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 5px;
+    transform: 0.3 ease;
+    border: none;
+}
+
+.contact-form .btn:hover{
+    cursor: pointer;
+    background-color: var(--primary-color);
+}
+
+.name, .email, .telephone, .comment {
+    margin: 30px;
+}
+
+.company {
+    background-color: white;
+    width: 25%;
+    margin: 30px auto 30px;
+    padding: 30px;
+}
+
+.company ul {
+    list-style: none;
+}
+
+.company ul li {
+    padding: 15px;
+}
+.company ul li a{
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.bottom .company h2 {
+    margin-bottom: 15px;
+}

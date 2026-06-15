@@ -1,0 +1,38 @@
+.deals {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto 100px;
+}
+
+.deals-cards {
+    width: 80%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.deals .deals-cards .item-container {
+    max-width: 280px;
+}
+
+.deals h1 {
+    text-align: center;
+    margin: 30px auto 20px;
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.deals #price {
+    width: 70px;
+}
+
+.deals hr {
+    width: 80%;
+    border: 1px solid lightgray;
+    margin: 70px auto 0px;
+}

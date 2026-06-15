@@ -1,0 +1,116 @@
+header {
+    width: 100%;
+    z-index: 99;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 30px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.353);
+    z-index: 2;
+}
+
+nav .logo img {
+    margin: 10px 0;
+    max-width: 300px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: var(--text-color);
+    color: var(--primary-color);
+}
+@media (max-width: 768px) {
+    nav .logo img {
+        margin: 10px 0;
+        max-width: 100px;
+    }
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        background-color: var(--primary-color);
+        position: absolute;
+        top: 14%;
+        right: 0;
+        padding: 15px;
+        gap: 15px;
+        width: 200px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        z-index: 20;
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+        pointer-events: none;
+    }
+
+    nav ul.active {
+        max-height: 100vh;
+        opacity: 1;
+        pointer-events: auto; 
+    }
+    nav ul li a {
+        text-decoration: none; 
+        color: var(--text-color); 
+        font-size: 1rem;
+        padding: 10px 15px; 
+        border-radius: 8px;
+        display: block;
+        transition: all 0.3s ease;
+    }
+    nav ul li {
+        padding: 10px;
+        transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+    }
+    nav ul li a:hover {
+        background-color: var(--text-color);
+        color: var(--primary-color);
+    }
+    .menu-toggle {
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: var(--text-color);
+        display: block;
+    }
+}
+
+header nav .cart-btn img {
+    max-height: 40px;
+    filter: invert(100%);
+}
+
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none;
+    }
+}

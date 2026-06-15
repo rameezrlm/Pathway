@@ -1,0 +1,37 @@
+.content {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+.privacy-terms {
+    width: 80%;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+}
+
+.privacy-terms h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.privacy-terms h3 {
+    font-size: 1.6rem;
+    margin-top: 20px;
+    color: #444;
+}
+
+.privacy-terms p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.privacy-terms ul {
+    margin: 0px 40px;
+}
